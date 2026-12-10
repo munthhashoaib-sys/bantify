@@ -2,9 +2,7 @@
 .env.*
 !.env.example
 node_modules/
+dist/
 *.zip
 .DS_Store
-bant-sales-opportunity-analyzer (4)/
-bant-sales-opportunity-analyzer (4)/
 firebase-applet-config.json
-dist/

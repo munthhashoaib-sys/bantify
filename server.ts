@@ -424,8 +424,7 @@ Generate the strict comparison text now.`;
 
   // ============ Salesforce OAuth 2.0 (Web Server Flow + PKCE) ============
   const SF_LOGIN_BASE =
-    process.env.SF_LOGIN_URL ||
-    "https://orgfarm-e28fdc53cf-dev-ed.develop.my.salesforce.com";
+    process.env.SF_LOGIN_URL || "https://login.salesforce.com";
 
   type SfSession = {
     accessToken: string;
